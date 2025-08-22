@@ -144,7 +144,8 @@ export class MemStorage implements IStorage {
       ...insertOrder,
       id,
       status: "pending",
-      specialInstructions: insertOrder.specialInstructions || null
+      specialInstructions: insertOrder.specialInstructions || null,
+      total: insertOrder.total.toString()
     };
     this.orders.set(id, order);
     return order;
