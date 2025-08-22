@@ -143,7 +143,8 @@ export class MemStorage implements IStorage {
     const order: Order = {
       ...insertOrder,
       id,
-      status: "pending"
+      status: "pending",
+      specialInstructions: insertOrder.specialInstructions || null
     };
     this.orders.set(id, order);
     return order;
